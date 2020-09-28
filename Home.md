@@ -22,7 +22,7 @@ Shown in the table below is all of the boards that have finished testing and are
 ***
 | Serial Number | Band Pass Filter |
 | ------------- | ------------- |
-| SQTD+00  | SXBP-29  |
+| [SQTD+00](SQTD+00)  | SXBP-29  |
 | SQTD+01  | SXBP-29  |
 | SQTD+02  | SXBP-29  |
 | SQTD+03  | SXBP-29  |
