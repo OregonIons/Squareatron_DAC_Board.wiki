@@ -23,9 +23,9 @@ Shown in the table below is all of the boards that have finished testing and are
 | Serial Number | Band Pass Filter |
 | ------------- | ------------- |
 | [SQTD+00](SQTD+00)  | SXBP-29  |
-| SQTD+01  | SXBP-29  |
-| SQTD+02  | SXBP-29  |
-| SQTD+03  | SXBP-29  |
+| [SQTD+01](SQTD+01)  | SXBP-29  |
+| [SQTD+02](SQTD+02)  | SXBP-29  |
+| [SQTD+03](SQTD+03) | SXBP-29  |
 # DAC Programming
 The DAC on board is a the [AD5541](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5541_5542.pdf) 16-bit DAC.
 Initial testing of this device was done by bit-banging TTL pulses on the [DIO_RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki) from Sinara.
