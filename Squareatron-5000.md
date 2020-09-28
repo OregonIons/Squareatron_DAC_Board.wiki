@@ -29,7 +29,7 @@ Every board in production has R7 and R8 removed to set FLTA: High and FTLB: Low
 
 Shown in the table below is all of the boards that have finished testing and are ready for use
 
-***
+
 | Serial Number | Band Pass Filter |
 | ------------- | ------------- |
 | [SQTD+00](SQTD+00)  | SXBP-29  |
