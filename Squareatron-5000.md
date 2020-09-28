@@ -30,12 +30,12 @@ Every board in production has R7 and R8 removed to set FLTA: High and FTLB: Low
 Shown in the table below is all of the boards that have finished testing and are ready for use
 
 
-| Serial Number | Band Pass Filter |
-| ------------- | ------------- |
-| [SQTD+00](SQTD+00)  | SXBP-29  |
-| [SQTD+01](SQTD+01)  | SXBP-29  |
-| [SQTD+02](SQTD+02)  | SXBP-29  |
-| [SQTD+03](SQTD+03) | SXBP-29  |
+| Serial Number | Band Pass Filter |Input current | Power Dissipated | DAC range | Tuning Range |
+| ------------- | ------------- |------------- | ------------- |------------- | ------------- |
+| SQTD+00 | SXBP-29  |||||
+| SQTD+01 | SXBP-29  |||||
+| SQTD+02  | SXBP-29  |||||
+| SQTD+03 | SXBP-29  |||||
 
 # DAC Programming
 The DAC on board is a the [AD5541](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5541_5542.pdf) 16-bit DAC.
