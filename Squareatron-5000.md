@@ -1,6 +1,6 @@
 This wiki describes the [Oregon Ions](https://github.com/OregonIons) programmable ultra-low AM noise rf source.
 
-The source consists of a Squareatron 5000 board, a DAC add-on board and a case.
+The source consists of a Squareatron 5000 board, a DAC add-on board, and an aluminium case.
 
 The v1.0 Squareatron board was originally designed by the [Oxford Ion Trap Group](https://github.com/OxfordIonTrapGroup) and can be found [here](https://github.com/OxfordIonTrapGroup/Squareatron-5000).  This project uses the v1.1 version modified by Oregon that can be found [here](https://github.com/OregonIons/Squareatron-5000).  Hopefully we'll eventually merge these changes.
 
