@@ -15,6 +15,7 @@ Every squareatron has had some modifications made to the squareatron to connect 
 
 ## Input filtering
 The squareatron has some initial filter that has to be set. Initially all of the jumpers are populated which results in the board shorting.
+
 ![](https://user-images.githubusercontent.com/44310870/94478676-7250a580-0188-11eb-9469-08aee98d77f3.PNG)
 
 
