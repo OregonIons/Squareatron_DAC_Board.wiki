@@ -1,4 +1,4 @@
-Welcome to the Squareatron_DAC_Board wiki!  This page includes each board that has been produced and tested along with the board specifications.
+This page includes each board that has been produced and tested along with the board specifications.
 
 Shown below are the schematic diagrams for the squareatron and the DAC tuning board that can be used for reference and will be referred to for the changes that have been made.
 ![](https://user-images.githubusercontent.com/44310870/94477583-f7d35600-0186-11eb-95c2-89c9800048b2.png)
