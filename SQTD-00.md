@@ -1,1 +1,0 @@
-Testing details from SQTD+00
