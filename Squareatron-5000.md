@@ -46,5 +46,6 @@ RF was being supplied during testing from the Sinara [Urukul](https://github.com
 # DAC Programming
 The DAC on board is a the [AD5541](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5541_5542.pdf) 16-bit DAC.
 Initial testing of this device was done by bit-banging TTL pulses on the [DIO_RJ45](https://github.com/sinara-hw/DIO_RJ45/wiki) from Sinara.
+The code used can be found [here](https://github.com/OregonIons/Squareatron_DAC_Board) and is called spi_timing.py
 
 ![](https://user-images.githubusercontent.com/44310870/94481777-20f6e500-018d-11eb-8b47-0f4be839e22c.PNG)
