@@ -33,7 +33,7 @@ The Squareatron is designed to run on the reference voltage supplied to the DAC 
 
 Shown in the table below is all of the boards that have finished testing and are ready for use
 All board were tested under the same conditions with an supply of 5.5V from a Rigol DP832 power supply. The boards range in current draw from 49 mA - 51 mA with power dissipation of 270 mW - 281 mW. The SXBP-35W filter is the only DC coupled filter used in production which results in a current of 65 - 69 mA and 350-380 mW of power.
-RF was being supplied during testing from the Sinara [Urukul](https://github.com/sinara-hw/Urukul/wiki) outputing 9.73 dBm at 30 MHz. 30 MHz is not the center of the pass band for all filters and results in different output powers.
+RF was being supplied during testing from the Sinara [Urukul](https://github.com/sinara-hw/Urukul/wiki) outputing 9.73 dBm at 30 MHz. 30 MHz is not the center of the pass band for all filters and results in different output powers. SQTD+08 is a special filter for lower frequency and was tested at 19.6 MHz with other conditions the same.
 
 
 | Serial Number | Band Pass Filter  | DAC range (V) | Output Range (dBm) |
