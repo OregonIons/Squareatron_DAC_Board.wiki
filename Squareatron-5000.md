@@ -46,6 +46,7 @@ RF was being supplied during testing from the Sinara [Urukul](https://github.com
 | SQTD+05 | BPF-C45  |0.0071 - 3.299|10.28 - 9.41|
 |SQTD+06  | BPF-C45  | 0.0074 - 3.298|10.16 - 9.30|
 |SQTD+07  | BPF-C45  | 0.0065 - 3.299|10.22 - 9.36|
+|SQTD+08  | SXBP-20R5+ | 0.0070- 3.298| 8.62 - 7.74 |
 
 # DAC Programming
 The DAC on board is a the [AD5541](https://www.analog.com/media/en/technical-documentation/data-sheets/AD5541_5542.pdf) 16-bit DAC.
